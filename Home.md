@@ -4,8 +4,9 @@ Also, you can use double type number!
 + No maximum or minimum limit, no floating point error.
 
 ***
-### Server.java runtime screenshot
+### Server runtime screenshot
 ![image](https://github.com/SalkCoding/CloudCalculator/assets/27879670/84c55982-be2c-4843-832c-a807d8a46bfa)
 
-### Client.java runtime screenshot (2 clients are running concurrently)
+### Client runtime screenshot
+2 clients are running concurrently <br>
 ![image](https://github.com/SalkCoding/CloudCalculator/assets/27879670/c4c8033b-54fd-4c08-8fae-62eafa8f9e91)
