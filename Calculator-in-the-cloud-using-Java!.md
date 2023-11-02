@@ -14,11 +14,11 @@ E.g., 10 + 20, -0.7 / 1.681, 9681 SUB 1684, 9 mUL 74
 
 Operator list
 |Operate|Operator (ignore case)|
-|---|---|
-|Add|:+, ADD:|
-|Subtract|:-, SUB:|
-|Multiply|:*, MUL:|
-|Divide|:/, DIV:|
+|---|:---:|
+|Add|+, ADD|
+|Subtract|-, SUB|
+|Multiply|*, MUL|
+|Divide|/, DIV|
 
 ### Response format
 
